@@ -26,17 +26,18 @@ This wiki provides info on how to build and install Halium Kernel on your Xiaomi
 |------------------:|:------:|--------------------|
 |          AppArmor |    Y   |                    |
 |      Boot into UI |    Y   |                    |
-|            Camera |    P   |                    |
+|             Wi-Fi |    Y   |                    |
+|         Bluetooth |    Y   |                    |
+|             Sound |    Y   |                    |
+|            Camera |    N   |Crashes after take one photo|
 |    Cellular Calls |    Y   |                    |
 |     Cellular Data |    Y   |                    |
 |               GPS |    Y   |                    |
 |           Sensors |    Y   |                    |
-|             Sound |    P   |                    |
+|       Fingerprint |    Y   |Sometimes it does not detect the fingerprint|
+|          Vibrator |    Y   |                    |
+|             Anbox |    N   |                    |
 | UBPorts Installer |    N   |                    |
 |  UBPorts Recovery |    N   |                    |
-|          Vibrator |    Y   |                    |
-|             Wi-Fi |    Y   |                    |
-|         Bluetooth |    Y   |                    |
-|             Anbox |    N   |                    |
 
 
