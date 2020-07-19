@@ -22,22 +22,20 @@ This wiki provides info on how to build and install Halium Kernel on your Xiaomi
 | Release Date | July 2018                                                       |
 
 ### Port status
-|         Component | Status | Details            |
-|------------------:|:------:|--------------------|
-|          AppArmor |    Y   |                    |
-|      Boot into UI |    Y   |                    |
-|             Wi-Fi |    Y   |                    |
-|         Bluetooth |    Y   |                    |
-|             Sound |    Y   |                    |
-|            Camera |    N   |Crashes after take one photo|
-|    Cellular Calls |    Y   |                    |
-|     Cellular Data |    Y   |                    |
-|               GPS |    Y   |                    |
-|           Sensors |    Y   |                    |
-|       Fingerprint |    Y   |Sometimes it does not detect the fingerprint|
-|          Vibrator |    Y   |                    |
-|             Anbox |    N   |                    |
-| UBPorts Installer |    N   |                    |
-|  UBPorts Recovery |    N   |                    |
-
-
+|         Component | Status | Details                                |
+|------------------:|:------:|----------------------------------------|
+|          AppArmor |    Y   |                                        |
+|      Boot into UI |    Y   |                                        |
+|             Wi-Fi |    Y   |                                        |
+|         Bluetooth |    Y   |                                        |
+|             Sound |    Y   |                                        |
+|            Camera |    N   |Crashes after taking one photo          |
+|    Cellular Calls |    Y   |                                        |
+|     Cellular Data |    Y   |                                        |
+|               GPS |    Y   |                                        |
+|           Sensors |    Y   |                                        |
+|       Fingerprint |    Y   |Sometimes not able to detect fingerprint|
+|          Vibrator |    Y   |                                        |
+|             Anbox |    Y   |                                        |
+| UBPorts Installer |    N   |                                        |
+|  UBPorts Recovery |    N   |                                        |
