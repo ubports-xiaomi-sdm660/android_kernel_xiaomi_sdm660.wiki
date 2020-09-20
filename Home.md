@@ -29,12 +29,13 @@ This wiki provides info on how to build and install Halium Kernel on your Xiaomi
 |             Wi-Fi |    Y   |                                        |
 |         Bluetooth |    Y   |                                        |
 |             Sound |    Y   |                                        |
-|            Camera |    N   |Crashes after taking one photo          |
+|            Camera |    Y   |                                        |
+|   Video Recording |    N   |                                        |
 |    Cellular Calls |    Y   |                                        |
 |     Cellular Data |    Y   |                                        |
 |               GPS |    Y   |                                        |
 |           Sensors |    Y   |                                        |
-|       Fingerprint |    Y   |Sometimes not able to detect fingerprint|
+|       Fingerprint |    Y   |                                        |
 |          Vibrator |    Y   |                                        |
 |             Anbox |    Y   |                                        |
 | UBPorts Installer |    N   |                                        |
