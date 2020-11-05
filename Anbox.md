@@ -3,7 +3,7 @@ You should except huge baterry drains, many apps may not work, and others may wo
 
 ## Installing and enabling Anbox
 
-1. Do SSH between the phone and your computer `ssh phablet@10.15.19.82`
+1. Do SSH between the phone and your computer `ssh phablet@10.15.19.82` or simply use terminal app
 2. `sudo mount -o rw,remount /`
 3. `sudo apt update && sudo apt install -y anbox-ubuntu-touch android-tools-adb`
 4. `mkdir ~/anbox-data`
