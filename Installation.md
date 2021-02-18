@@ -4,7 +4,7 @@ If you downloaded a zip file, follow the below given instructions:
 
 1. Ensure your bootloader is unlocked. Instructions for this can be found [here](https://forum.xda-developers.com/mi-a2/how-to/guide-how-to-unlock-bootloader-xiaomi-t3831484).
 2. Reboot to fastboot. (Reboot your phone and hold down the volume down button)
-3. Flash the official [Android 9 firmware](https://bigota.d.miui.com/V10.0.17.0.PDIMIXM/jasmine_global_images_V10.0.17.0.PDIMIXM_20191108.0000.00_9.0_94629a1855.tgz) provided by Xiaomi with _Xiaomi Flash Tool_ on Windows or `flash_all.sh` on Linux. If the script is stuck in the title on Linux, run it as root. **Android 10 is not compatible**
+3. Flash the official [Android 9 firmware](https://github.com/ubports-xiaomi-sdm660/artifacts/releases/download/v0.1/jasmine_sprout_stock_android9.zip) provided by Xiaomi with stock or TWRP recovery (Make sure you are booted in Slot B before booting into recovery). **Android 10 is not compatible**
 4. Hold the volume down button after the device reboots automatically to boot in fastboot mode.
 5. Boot [TWRP](https://dl.twrp.me/jasmine_sprout/twrp-3.4.0-0-jasmine_sprout.img.html) from fastboot using `fastboot boot twrp-3.4.0-0-jasmine_sprout.img`
 6. Go to Advanced, then ADB sideload and slide to proceed.
