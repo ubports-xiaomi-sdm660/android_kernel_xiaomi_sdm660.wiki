@@ -30,7 +30,7 @@ This wiki provides info on how to build and install Halium Kernel on your Xiaomi
 |         Bluetooth |    Y   |                                        |
 |             Sound |    Y   |                                        |
 |            Camera |    Y   |                                        |
-|   Video Recording |    N   |                                        |
+|   Video Recording |    Y   |                                        |
 |    Cellular Calls |    Y   |                                        |
 |     Cellular Data |    Y   |                                        |
 |               GPS |    Y   |                                        |
@@ -38,5 +38,5 @@ This wiki provides info on how to build and install Halium Kernel on your Xiaomi
 |       Fingerprint |    Y   |                                        |
 |          Vibrator |    Y   |                                        |
 |             Anbox |    Y   |                                        |
-| UBPorts Installer |    N   |                                        |
-|  UBPorts Recovery |    N   |                                        |
+| UBPorts Installer |    Y   |                                        |
+|  UBPorts Recovery |    Y   |                                        |
